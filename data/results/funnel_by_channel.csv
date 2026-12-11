@@ -1,0 +1,6 @@
+medium,view_sessions,cart_sessions,checkout_sessions,purchase_sessions,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,view_to_purchase_pct
+organic,18644,4546,2254,1033,24.4,49.6,45.8,5.5
+referral,10102,2793,1483,782,27.6,53.1,52.7,7.7
+(none),12737,3381,1708,804,26.5,50.5,47.1,6.3
+Unknown,11750,3308,1734,889,28.2,52.4,51.3,7.6
+cpc,2269,550,254,118,24.2,46.2,46.5,5.2

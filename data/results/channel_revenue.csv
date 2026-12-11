@@ -1,0 +1,6 @@
+medium,users,buyers,total_revenue,revenue_per_user,user_conversion_pct
+organic,86295,1016,74288.0,0.86,1.18
+referral,41924,763,58532.0,1.4,1.82
+Unknown,49637,872,56557.0,1.14,1.76
+(none),57994,791,54588.0,0.94,1.36
+cpc,11936,117,6879.0,0.58,0.98

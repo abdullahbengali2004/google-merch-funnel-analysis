@@ -1,0 +1,7 @@
+country,view_sessions,cart_sessions,checkout_sessions,purchase_sessions,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,view_to_purchase_pct
+United States,24441,6470,3272,1592,26.5,50.6,48.7,6.5
+India,5206,1327,665,328,25.5,50.1,49.3,6.3
+Canada,4222,1136,594,286,26.9,52.3,48.1,6.8
+United Kingdom,1740,450,229,119,25.9,50.9,52.0,6.8
+France,1102,278,131,68,25.2,47.1,51.9,6.2
+Spain,1002,274,150,77,27.3,54.7,51.3,7.7

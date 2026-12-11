@@ -1,0 +1,4 @@
+device_category,view_sessions,cart_sessions,checkout_sessions,purchase_sessions,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,view_to_purchase_pct
+desktop,32392,8446,4300,2054,26.1,50.9,47.8,6.3
+mobile,21883,5822,2968,1489,26.6,51.0,50.2,6.8
+tablet,1227,310,165,83,25.3,53.2,50.3,6.8
